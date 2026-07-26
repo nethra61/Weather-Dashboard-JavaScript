@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌤 Weather Dashboard</h1>
+
+        <div class="search">
+            <input type="text" id="city" placeholder="Enter city name">
+            <button onclick="getWeather()">Search</button>
+        </div>
+
+
+        <div class="weather-box">
+
+            <h2 id="cityName">City Name</h2>
+
+            <p id="condition">Weather Condition</p>
+
+            <p>
+                🌡 Temperature:
+                <span id="temperature"></span>
+            </p>
+
+            <p>
+                💧 Humidity:
+                <span id="humidity"></span>
+            </p>
+
+            <p>
+                🌬 Wind Speed:
+                <span id="wind"></span>
+            </p>
+
+        </div>
+
+
+        <p id="error"></p>
+
+    </div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
